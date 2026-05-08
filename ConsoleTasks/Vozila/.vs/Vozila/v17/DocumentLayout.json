@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\vozila\\vozila\\upozorenjenosivost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|solutionrelative:vozila\\upozorenjenosivost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\vozila\\vozila\\put.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|solutionrelative:vozila\\put.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\vozila\\vozila\\kamion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|solutionrelative:vozila\\kamion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\vozila\\vozila\\ivozilo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F075F791-0AC2-48FE-BA81-4CC28980A720}|Vozila\\Vozila.csproj|solutionrelative:vozila\\ivozilo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpozorenjeNosivost.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\UpozorenjeNosivost.cs",
+              "RelativeDocumentMoniker": "Vozila\\UpozorenjeNosivost.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\UpozorenjeNosivost.cs",
+              "RelativeToolTip": "Vozila\\UpozorenjeNosivost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:47:55.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Put.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\Put.cs",
+              "RelativeDocumentMoniker": "Vozila\\Put.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\Put.cs",
+              "RelativeToolTip": "Vozila\\Put.cs",
+              "ViewState": "AgIAAHgAAAAANDMzMzMfwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:47:45.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kamion.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\Kamion.cs",
+              "RelativeDocumentMoniker": "Vozila\\Kamion.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\Kamion.cs",
+              "RelativeToolTip": "Vozila\\Kamion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:47:37.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IVozilo.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\IVozilo.cs",
+              "RelativeDocumentMoniker": "Vozila\\IVozilo.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Vozila\\Vozila\\IVozilo.cs",
+              "RelativeToolTip": "Vozila\\IVozilo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:47:22.555Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

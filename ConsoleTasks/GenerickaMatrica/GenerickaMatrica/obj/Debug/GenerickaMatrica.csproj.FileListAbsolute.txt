@@ -1,0 +1,8 @@
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\obj\Debug\GenerickaMatrica.csproj.AssemblyReference.cache
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\obj\Debug\GenerickaMatrica.csproj.CoreCompileInputs.cache
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\bin\Debug\GenerickaMatrica.exe.config
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\bin\Debug\GenerickaMatrica.exe
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\bin\Debug\GenerickaMatrica.pdb
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\obj\Debug\GenerickaMatrica.exe
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\obj\Debug\GenerickaMatrica.pdb
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\GenerickaMatrica\GenerickaMatrica\obj\Debug\GenerickaMatrica.exe.config

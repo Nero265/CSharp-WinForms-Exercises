@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\student\\fakultet\\kolekcija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\kolekcija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\student\\fakultet\\uredjenakolekcija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\uredjenakolekcija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Kolekcija.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Kolekcija.cs",
+              "RelativeDocumentMoniker": "Fakultet\\Kolekcija.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Kolekcija.cs",
+              "RelativeToolTip": "Fakultet\\Kolekcija.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:41:13.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UredjenaKolekcija.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\UredjenaKolekcija.cs",
+              "RelativeDocumentMoniker": "Fakultet\\UredjenaKolekcija.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\UredjenaKolekcija.cs",
+              "RelativeToolTip": "Fakultet\\UredjenaKolekcija.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:41:03.023Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

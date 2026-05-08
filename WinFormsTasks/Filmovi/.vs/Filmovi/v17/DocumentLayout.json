@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\filmovi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|solutionrelative:filmovi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\filmovi\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|solutionrelative:filmovi\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\filmovi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|solutionrelative:filmovi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\filmovi\\podaci o filmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|solutionrelative:filmovi\\podaci o filmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\forms\\filmovi\\filmovi\\podaci o filmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C2C60C2-3678-4A75-A0FE-9415DAF30165}|Filmovi\\Filmovi.csproj|solutionrelative:filmovi\\podaci o filmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Podaci o Filmu.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Podaci o Filmu.cs",
+              "RelativeDocumentMoniker": "Filmovi\\Podaci o Filmu.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Podaci o Filmu.cs",
+              "RelativeToolTip": "Filmovi\\Podaci o Filmu.cs",
+              "ViewState": "AgIAAA4AAABgZmZmZmY2wBsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:01:38.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Podaci o Filmu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Podaci o Filmu.cs",
+              "RelativeDocumentMoniker": "Filmovi\\Podaci o Filmu.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Podaci o Filmu.cs [Design]",
+              "RelativeToolTip": "Filmovi\\Podaci o Filmu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:57:37.369Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Form1.cs",
+              "RelativeDocumentMoniker": "Filmovi\\Form1.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Form1.cs",
+              "RelativeToolTip": "Filmovi\\Form1.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:38:55.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Form1.cs",
+              "RelativeDocumentMoniker": "Filmovi\\Form1.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Form1.cs [Design]",
+              "RelativeToolTip": "Filmovi\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:08:34.014Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Film.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Film.cs",
+              "RelativeDocumentMoniker": "Filmovi\\Film.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Forms\\Filmovi\\Filmovi\\Film.cs",
+              "RelativeToolTip": "Filmovi\\Film.cs",
+              "ViewState": "AgIAAAkAAAAwMzMzMzMvwBEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:31:37.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

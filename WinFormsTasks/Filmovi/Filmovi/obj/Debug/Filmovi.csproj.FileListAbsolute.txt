@@ -1,0 +1,12 @@
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\bin\Debug\Filmovi.exe.config
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\bin\Debug\Filmovi.exe
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\bin\Debug\Filmovi.pdb
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.csproj.AssemblyReference.cache
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.Form1.resources
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.Properties.Resources.resources
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.csproj.GenerateResource.cache
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.csproj.CoreCompileInputs.cache
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.exe
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.pdb
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.exe.config
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Forms\Filmovi\Filmovi\obj\Debug\Filmovi.Podaci_o_Filmu.resources

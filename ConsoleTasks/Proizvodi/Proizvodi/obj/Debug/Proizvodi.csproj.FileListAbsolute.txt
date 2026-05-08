@@ -1,0 +1,7 @@
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Proizvodi\Proizvodi\obj\Debug\Proizvodi.csproj.AssemblyReference.cache
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Proizvodi\Proizvodi\obj\Debug\Proizvodi.csproj.CoreCompileInputs.cache
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Proizvodi\Proizvodi\bin\Debug\Proizvodi.exe.config
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Proizvodi\Proizvodi\bin\Debug\Proizvodi.exe
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Proizvodi\Proizvodi\bin\Debug\Proizvodi.pdb
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Proizvodi\Proizvodi\obj\Debug\Proizvodi.exe
+C:\Users\Bogdanovici\OneDrive\Desktop\Elfak\PJ\C#-vezbanje\Proizvodi\Proizvodi\obj\Debug\Proizvodi.pdb

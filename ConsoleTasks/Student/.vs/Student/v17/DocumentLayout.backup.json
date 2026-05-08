@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\fakultet\\kolekcija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\kolekcija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\fakultet\\studentsaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\studentsaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\fakultet\\studentfib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\studentfib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\fakultet\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\druga godina\\pj\\c#-vezbanje\\student\\fakultet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3C4446C-38CF-4299-97B2-75EBD32EFF07}|Fakultet\\Fakultet.csproj|solutionrelative:fakultet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Kolekcija.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Kolekcija.cs",
+              "RelativeDocumentMoniker": "Fakultet\\Kolekcija.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Kolekcija.cs",
+              "RelativeToolTip": "Fakultet\\Kolekcija.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:27:42.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentSAF.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\StudentSAF.cs",
+              "RelativeDocumentMoniker": "Fakultet\\StudentSAF.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\StudentSAF.cs",
+              "RelativeToolTip": "Fakultet\\StudentSAF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:24:57.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentFIB.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\StudentFIB.cs",
+              "RelativeDocumentMoniker": "Fakultet\\StudentFIB.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\StudentFIB.cs",
+              "RelativeToolTip": "Fakultet\\StudentFIB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:22:58.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Student.cs",
+              "RelativeDocumentMoniker": "Fakultet\\Student.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Student.cs",
+              "RelativeToolTip": "Fakultet\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:22:22.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Program.cs",
+              "RelativeDocumentMoniker": "Fakultet\\Program.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\Druga godina\\PJ\\C#-vezbanje\\Student\\Fakultet\\Program.cs",
+              "RelativeToolTip": "Fakultet\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:21:42.598Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

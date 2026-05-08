@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\PJ\\C#-vezbanje\\Forms\\zad1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3C89DF-C14C-4455-860B-7EEC4E82ABAA}|zad1\\zad1.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\pj\\c#-vezbanje\\forms\\zad1\\zad1\\automobil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3C89DF-C14C-4455-860B-7EEC4E82ABAA}|zad1\\zad1.csproj|solutionrelative:zad1\\automobil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3C89DF-C14C-4455-860B-7EEC4E82ABAA}|zad1\\zad1.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\pj\\c#-vezbanje\\forms\\zad1\\zad1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3C89DF-C14C-4455-860B-7EEC4E82ABAA}|zad1\\zad1.csproj|solutionrelative:zad1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3C89DF-C14C-4455-860B-7EEC4E82ABAA}|zad1\\zad1.csproj|c:\\users\\bogdanovici\\onedrive\\desktop\\elfak\\pj\\c#-vezbanje\\forms\\zad1\\zad1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC3C89DF-C14C-4455-860B-7EEC4E82ABAA}|zad1\\zad1.csproj|solutionrelative:zad1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\PJ\\C#-vezbanje\\Forms\\zad1\\zad1\\Form1.cs",
+              "RelativeDocumentMoniker": "zad1\\Form1.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\PJ\\C#-vezbanje\\Forms\\zad1\\zad1\\Form1.cs",
+              "RelativeToolTip": "zad1\\Form1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAnwBwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:13:56.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Automobil.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\PJ\\C#-vezbanje\\Forms\\zad1\\zad1\\Automobil.cs",
+              "RelativeDocumentMoniker": "zad1\\Automobil.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\PJ\\C#-vezbanje\\Forms\\zad1\\zad1\\Automobil.cs",
+              "RelativeToolTip": "zad1\\Automobil.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAADwv2gAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:44:07.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\PJ\\C#-vezbanje\\Forms\\zad1\\zad1\\Form1.cs",
+              "RelativeDocumentMoniker": "zad1\\Form1.cs",
+              "ToolTip": "C:\\Users\\Bogdanovici\\OneDrive\\Desktop\\Elfak\\PJ\\C#-vezbanje\\Forms\\zad1\\zad1\\Form1.cs [Design]",
+              "RelativeToolTip": "zad1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:25:58.595Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
